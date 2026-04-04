@@ -98,11 +98,11 @@ function Header() {
 
           </div>
         }       
-        <div className="absolute inline-flex  h-16 w-220 mx-30 rounded-xl border-1 my-120">
+        <div className="absolute inline-flex  h-16 w-220 mx-30 rounded-xl my-120 ">
           <input
             onChange={(e) => setInput(e.target.value)}
             value={input}
-            className="h-9 w-190 text-center text-semibold border-1 boredr-slate-200 rounded-xl my-3 mx-6 text-red-800 "
+            className="h-9 w-190 text-center text-semibold border-1 boredr-slate-200 rounded-xl my-3 mx-6 text-red-800 bg--slate-100 focus-outline-none bg-white  "
             type="text"
             placeholder="Search any Prompt Here...."
           />
@@ -119,8 +119,8 @@ function Header() {
         </div>
 
         <div className="absolute h-10 w-255 text-center font-medium my-138">
-          <p className="text-emerald-950">Gemini may display inaccurate info. Terms & Conditions Apply....<u className="text-teal-400">GEMINI.API CHATBOX</u></p>
-          <p className="my-1 text-teal-400"><u>www.C-hat.Gpt.com</u></p>
+          <p className="text-emerald-950">Gemini may display inaccurate info. Terms & Conditions Apply....<u className="text-yellow-800">GEMINI.API CHATBOX</u></p>
+          <p className="my-1 text-yellow-900"><u>www.C-hat.Gpt.com</u></p>
         </div>
     
       </div>
